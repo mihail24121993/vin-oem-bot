@@ -5,7 +5,9 @@ app.get('/', (req, res) => {
   res.send('Bot is running');
 });
 
-app.listen(process.env.PORT || 3000)
+app.listen(process.env.PORT || 3000, () => {
+  console.log('Server started');
+});
 const TelegramBot = require('node-telegram-bot-api');
 const fs = require('fs');
 
