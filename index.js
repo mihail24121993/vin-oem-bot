@@ -11,7 +11,7 @@ app.listen(process.env.PORT || 3000, () => {
 const TelegramBot = require('node-telegram-bot-api');
 const fs = require('fs');
 
-const token = 'const token = process.env.BOT_TOKEN;';
+const token = process.env.BOT_TOKEN;
 const adminChatId = 8314964619;
 const supportUsername = '@CarhubRO';
 
